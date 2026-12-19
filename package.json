@@ -1,19 +1,19 @@
 {
   "name": "th-address-autocomplete",
-  "version": "1.5.3.5",
-  "description": "[https://earthchie.github.io/jquery.Thailand.js/](https://earthchie.github.io/jquery.Thailand.js/)",
+  "version": "2.0.1",
+  "description": "jquery.Thailand.js",
   "main": "jquery.Thailand.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/prapats/jquery.Thailand.js.git"
+    "url": "git+https://github.com/fujiking/jquery.Thailand.js.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/prapats/jquery.Thailand.js/issues"
+    "url": "https://github.com/fujiking/jquery.Thailand.js/issues"
   },
-  "homepage": "https://github.com/prapats/jquery.Thailand.js#readme"
+  "homepage": "https://github.com/fujiking/jquery.Thailand.js#readme"
 }

@@ -1287,6 +1287,15 @@
         "province_code": 10
     },
     {
+        "district": "นวมินทร์",
+        "amphoe": "บึงกุ่ม",
+        "province": "กรุงเทพมหานคร",
+        "zipcode": 10240,
+        "district_code": false,
+        "amphoe_code": 1027,
+        "province_code": 10
+    },
+    {
         "district": "นวลจันทร์",
         "amphoe": "บึงกุ่ม",
         "province": "กรุงเทพมหานคร",
